@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 min-h-screen;
+  font-family: theme('fontFamily.sans');
+}
+
+a {
+  @apply text-brand-300 hover:text-brand-200 transition;
+}
+
+input,
+textarea,
+select {
+  @apply bg-slate-900 border border-slate-800 rounded-lg px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition;
+}
+
+button {
+  @apply inline-flex items-center justify-center rounded-lg bg-brand-500 text-white font-semibold text-sm px-4 py-2 transition hover:bg-brand-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.card {
+  @apply bg-slate-900/60 border border-slate-800 rounded-2xl shadow-lg shadow-slate-950/40 backdrop-blur-sm;
+}
+
+.section-title {
+  @apply text-lg font-semibold text-slate-100;
+}
+
+.section-subtitle {
+  @apply text-sm text-slate-400;
+}
+
+.brutalist {
+  @apply border border-dashed border-brand-500/50;
+}
